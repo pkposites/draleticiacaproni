@@ -3,7 +3,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 /* ============================================================
    CONFIG
 ============================================================= */
-var WHATSAPP_NUMBER = "5511984954018";
+var WHATSAPP_NUMBER = "5511977799437";
 
 /* ============================================================
    CAPTURA DE ORIGEM DO LEAD (UTM + parâmetros dinâmicos do Meta Ads)
