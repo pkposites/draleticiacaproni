@@ -222,9 +222,8 @@ function buildWhatsappUrl() {
   var nome = (leadNomeInput && leadNomeInput.value.trim()) || '';
   var telefone = (leadTelefoneInput && leadTelefoneInput.value.trim()) || '';
 
-  var msg = nome ? "Olá! Meu nome é " + nome + "." : "Olá!";
-  msg += " Vim através da página de Letícia Caproni e gostaria "
-    + "de agendar uma avaliação inicial com a equipe da Exen.";
+  var msg = "Quero Informações sobre atendimento com Dra Letícia";
+  if (nome) msg += "\n\nMeu nome é " + nome + ".";
   if (telefone) msg += "\n\nMeu WhatsApp: " + telefone;
 
   if (quizAnswers.objetivo) {
